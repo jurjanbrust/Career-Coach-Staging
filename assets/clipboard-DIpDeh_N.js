@@ -1,0 +1,1 @@
+async function e(e,t,n){try{return await navigator.clipboard.writeText(e),t?.(),!0}catch{return n?.(),!1}}export{e as t};
