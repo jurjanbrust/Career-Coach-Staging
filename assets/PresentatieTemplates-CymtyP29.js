@@ -1,4 +1,4 @@
-import{i as e}from"./rolldown-runtime-aKtaBQYM.js";import{c as t,n,r,s as i}from"./I18nContext-DI9f8uoK.js";import{D as a,S as o,a as s,o as c,u as l,w as u}from"./index-BD2qsK1j.js";import{t as d}from"./SectionHeader-BdT-uybn.js";var f=e(t(),1),p=3;function m(e){return`<!doctype html><html><head><meta charset="utf-8"><style>
+import{i as e}from"./rolldown-runtime-aKtaBQYM.js";import{c as t,n,r,s as i}from"./I18nContext-DI9f8uoK.js";import{D as a,S as o,a as s,o as c,u as l,w as u}from"./index--DjIMAcP.js";import{t as d}from"./SectionHeader-BdT-uybn.js";var f=e(t(),1),p=3;function m(e){return`<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{margin:0;padding:0;width:1280px;height:720px;background:#0f1117;color:#e2e8f0;font-family:Inter,system-ui,sans-serif;display:flex;align-items:center;justify-content:center;box-sizing:border-box;}
 .box{text-align:center;padding:0 80px;}
 h1{font-size:44px;margin:0 0 16px;}
